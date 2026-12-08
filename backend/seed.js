@@ -13,7 +13,7 @@ const productos = [
         precio: 850,
         categoria: 'accesorios',
         stock: 20,
-        imagen: 'https://placehold.co/400x300?text=Mouse'
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF57ocdS-eMJe59H8PLiBSk9q4J75BykB3P6EF7WWEalx4oO_HSdbpnBho&s=10'
     },
     {
         nombre: 'Teclado mecanico',
@@ -21,7 +21,7 @@ const productos = [
         precio: 2300,
         categoria: 'accesorios',
         stock: 15,
-        imagen: 'https://placehold.co/400x300?text=Teclado'
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpegALIAcVVauaVRgffjKJtRSuzDoAXSBcpwiT3bZPbsClqms2edeHo-BX&s=10'
     },
     {
         nombre: 'Control para PC',
@@ -29,7 +29,7 @@ const productos = [
         precio: 1800,
         categoria: 'accesorios',
         stock: 12,
-        imagen: 'https://placehold.co/400x300?text=Control'
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN8RxvbEfyH6TGn1H0tMxBARoIoi2Aenn13aC-j6p-cWwb267uEXgI1PE&s=10'
     },
     {
         nombre: 'Mousepad XL',
@@ -37,7 +37,7 @@ const productos = [
         precio: 650,
         categoria: 'accesorios',
         stock: 25,
-        imagen: 'https://placehold.co/400x300?text=Mousepad'
+        imagen: 'https://promart.vteximg.com.br/arquivos/ids/7967404-1000-1000/image-ea99c922bb3240e081ad413efdb964e3.jpg?v=638507007732800000'
     },
     {
         nombre: 'Audifonos gaming',
@@ -45,7 +45,7 @@ const productos = [
         precio: 1500,
         categoria: 'audio',
         stock: 10,
-        imagen: 'https://placehold.co/400x300?text=Audifonos'
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfXceGZ8aXAY19iKg_nKGLaIjja-j1TazQe_ih25_6LP3cMQT8CWsj1aPG&s=10'
     },
     {
         nombre: 'Microfono USB',
@@ -53,7 +53,7 @@ const productos = [
         precio: 2500,
         categoria: 'audio',
         stock: 8,
-        imagen: 'https://placehold.co/400x300?text=Microfono'
+        imagen: 'https://portatilshoprd.com/wp-content/uploads/2024/09/610Cp3P9KGL._AC_SL1500_-1.jpg'
     }
 ]
 
