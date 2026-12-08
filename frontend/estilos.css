@@ -1,0 +1,365 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    color: #18232d;
+}
+
+header {
+    background: #18232d;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #f97316;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f97316;
+}
+
+.portada {
+    background: #243442;
+    color: white;
+    padding: 45px 6%;
+    border-bottom: 4px solid #f97316;
+}
+
+.portada h1 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.portada p {
+    margin: 8px 0;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+    min-height: 60vh;
+}
+
+.filtros {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+input, select, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.filtros input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.producto {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.producto img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.producto h3 {
+    font-size: 18px;
+}
+
+.precio {
+    color: #d95b0b;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+button {
+    background: #ea580c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c2410c;
+}
+
+.producto button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.producto a {
+    color: #18232d;
+    text-decoration: none;
+}
+
+footer {
+    background: #18232d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.detalle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 35px;
+    background: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.detalle img {
+    width: 350px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.detalle-info {
+    flex: 1;
+    min-width: 200px;
+}
+
+.item-carrito {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.item-carrito img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.item-carrito input {
+    width: 75px;
+}
+
+.info-carrito {
+    flex: 1;
+}
+
+.resumen {
+    background: white;
+    padding: 25px;
+    margin-top: 20px;
+    text-align: right;
+    border-radius: 8px;
+}
+
+.btn-quitar {
+    background: #b91c1c;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+
+.formulario {
+    max-width: 420px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.formulario h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario input {
+    width: 100%;
+}
+
+.formulario label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.formulario button {
+    margin-top: 10px;
+}
+
+.formulario a {
+    color: #ea580c;
+}
+
+#mensaje {
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+nav span {
+    color: #f97316;
+    margin-left: 15px;
+}
+
+.pedido {
+    background: white;
+    border: 1px solid #ddd;
+    border-left: 4px solid #ea580c;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.pedido h3 {
+    margin-top: 0;
+}
+
+.pedido li {
+    margin-bottom: 8px;
+}
+
+.estado {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.pendiente {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.enviado {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.entregado {
+    background: #dcfce7;
+    color: #166534;
+}
+
+
+.seccion-admin {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+#formProducto {
+    display: grid;
+    gap: 12px;
+    max-width: 550px;
+}
+
+#formProducto label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#formProducto textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+#cancelar {
+    background: #64748b;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #18232d;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+td img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+td button {
+    margin: 4px;
+}
+
+.btn-eliminar {
+    background: #b91c1c;
+}
+
+.pedido select {
+    margin: 10px;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PuntoGamer RD</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">Punto<span>Gamer</span> RD</a>
+        <nav id="menu"></nav>
+    </header>
+
+    <section class="portada">
+        <p>Accesorios para tu setup</p>
+        <h1>Equipa tu zona de juego</h1>
+        <p>Encuentra lo que necesitas para jugar a otro nivel.</p>
+    </section>
+
+    <main>
+        <h2>Nuestros productos</h2>
+
+        <div class="filtros">
+            <input type="text" id="buscar" placeholder="Buscar producto...">
+
+            <select id="categoria">
+                <option value="">Todas las categorias</option>
+                <option value="accesorios">Accesorios</option>
+                <option value="audio">Audio</option>
+            </select>
+        </div>
+
+        <div id="productos" class="productos"></div>
+    </main>
+
+    <footer>
+        <p>PuntoGamer RD | Santo Domingo</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

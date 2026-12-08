@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | PuntoGamer RD</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="index.html">Punto<span>Gamer</span> RD</a>
+        <nav id="menu"></nav>
+    </header>
+
+    <main>
+        <div class="formulario">
+            <h1>Crear cuenta</h1>
+
+            <form id="formRegistro">
+                <label>Nombre completo</label>
+                <input type="text" id="nombre" required>
+
+                <label>Correo electronico</label>
+                <input type="email" id="email" required>
+
+                <label>Contraseña</label>
+                <input type="password" id="password" required>
+
+                <button type="submit">Registrarme</button>
+
+                <p id="mensaje"></p>
+            </form>
+
+            <p>Ya tienes cuenta?
+                <a href="login.html">Inicia sesion</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>PuntoGamer RD | Santo Domingo</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
