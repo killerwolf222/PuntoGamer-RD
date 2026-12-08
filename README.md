@@ -81,7 +81,7 @@ Para ejecutar el frontend, abrir la carpeta frontend en Visual Studio Code y eje
 
 ## División del trabajo
 
-El proyecto fue desarrollado de manera individual por Ángel Gabriel Moquete de la Rosa, quien realizó las siguientes partes:
+El proyecto fue desarrollado de manera individual por mi Ángel Gabriel Moquete de la Rosa, quien realizó las siguientes partes:
 
 - Autenticación y usuarios.
 - Productos y catálogo.
